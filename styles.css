@@ -1,0 +1,58 @@
+.addBtn{
+height: 150px;
+position: absolute;
+top: 300px;
+left: 340px;
+
+}
+
+.name{
+position: absolute;
+top: 200px;
+left: 500px;
+}
+
+.description{
+position: absolute;
+top: 200px;
+left: 100px;
+}
+
+
+
+.link{
+position: absolute;
+top: 50px;
+left: 500px;
+}
+
+.price{
+position: absolute;
+top: 50px;
+left: 100px;
+}
+
+.readyProduct{
+border: 2px solid black;
+color: black;
+height: 600px;
+width: 600px;
+position: absolute;
+right: 550px;
+}
+
+
+.showImg{
+height: 300px;
+
+
+}
+h1{
+position: absolute;
+left: 250px;
+}
+h2{
+position: absolute;
+left: 256px;
+top: 50px;
+}
