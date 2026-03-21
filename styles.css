@@ -16,6 +16,7 @@ left: 500px;
 position: absolute;
 top: 200px;
 left: 100px;
+
 }
 
 
@@ -44,15 +45,26 @@ right: 550px;
 
 .showImg{
 height: 300px;
-
-
+position: absolute;
+top: 150px;
+display: none;
 }
+
 h1{
 position: absolute;
 left: 250px;
+display: none;
 }
 h2{
 position: absolute;
-left: 256px;
+left: 250px;
 top: 50px;
+display: none;
+}
+
+h3{
+position: absolute;
+right: 200px;
+top: 500px;
+display: none;
 }
